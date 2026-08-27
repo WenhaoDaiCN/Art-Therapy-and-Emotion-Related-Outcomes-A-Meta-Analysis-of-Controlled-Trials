@@ -1,0 +1,1 @@
+# Art-Therapy-and-Emotion-Related-Outcomes-A-Meta-Analysis-of-Controlled-Trials
